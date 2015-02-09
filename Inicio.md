@@ -1,0 +1,1 @@
+"Ningún lenguaje de programación es perfecto". Así que es trabajo del desarrollador o el programador, utilizar buenas prácticas a la hora de trabajar, para poder garantizar la calidad del producto de software.

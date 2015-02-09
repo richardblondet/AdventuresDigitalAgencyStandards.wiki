@@ -1,1 +1,0 @@
-Estándares para codificar. 
